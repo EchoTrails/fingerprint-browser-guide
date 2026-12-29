@@ -1,0 +1,22 @@
+<!doctype html>
+<html lang="zh-CN"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self'; script-src 'self'; base-uri 'none'; form-action 'none'">
+<title>等待时间对照 · EchoTrails</title>
+<link rel="stylesheet" href="guide.css"><link rel="stylesheet" href="timings.css">
+<script defer src="timings.js"></script><script defer src="timings-ui.js"></script>
+</head><body>
+<header><strong>EchoTrails <b>/</b> 等待时间</strong><a href="selector.html">返回选型核对单</a></header>
+<main>
+<h1>两份方案，等了多久？</h1>
+<p class="intro">初始数据为虚构示例。只汇总输入记录，不访问店铺、不发起测速。先看完成次数，再读完成样本的中位数。</p>
+<section class="input">
+<div class="line"><h2><label for="data">操作记录 · TSV</label></h2><div><button id="sample">虚构示例</button> <button id="clear">仅留表头</button></div></div>
+<textarea id="data" wrap="off" autocomplete="off" spellcheck="false" aria-describedby="format" placeholder="解压完整文件夹并启用 JavaScript。"></textarea>
+<p id="format">同组固定站点、目标字段、时段及超时标准，使用匿名代号。首次 / 切换分别统计。完成填正数秒，超时或报错填 -。</p>
+<div class="line"><button id="run">计算统计</button><button id="save" disabled>导出结果 .md</button></div>
+</section>
+<p role="alert" id="error"></p>
+<div id="cards" aria-live="polite"></div>
+<p class="note">没有记录 ≠ 零失败。只要时段、设备或操作终点不同，就应另起条件组。结果不代表带宽或厂商排名。关闭页面前请自行保存。</p>
+</main></body></html>

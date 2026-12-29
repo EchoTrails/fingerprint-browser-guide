@@ -1,0 +1,8 @@
+a{color:#5032ac}section{padding:18px 22px}.line{display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap}
+label{border:none;padding:0;font-size:16px}button{padding:8px 12px}button:disabled{opacity:.5;cursor:not-allowed}
+textarea{display:block;resize:vertical;width:100%;min-height:225px;border-radius:8px;border:1px solid #cdd0de;background:#f7f8fd;margin:12px 0;padding:12px;tab-size:11;font:14px/1.5 Consolas,'Microsoft YaHei',monospace;color:#242841}
+#format{font-size:14px;margin-bottom:14px}#error{color:#9d3015;margin-top:12px}
+#cards{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;font-variant-numeric:tabular-nums}
+#cards section{overflow-wrap:anywhere}#cards h2{font-weight:600;color:#575974}
+#cards strong{display:block;font-size:26px;margin:5px 0;color:#39249b}#cards p{font-size:14px;color:#353953}
+@media(max-width:650px){section{padding:14px}textarea{tab-size:8}#cards{grid-template-columns:1fr}header{flex-wrap:wrap}button{padding:8px 10px}}

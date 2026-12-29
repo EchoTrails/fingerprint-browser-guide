@@ -5,7 +5,7 @@ const {questions, verdict, exportTable, platforms, needs} = require('../tools/ru
 test('deduplicates scenarios and ignores unrecognized keys', () => {
   const q = questions(['amazon','amazon','__proto__','move']);
   assert.deepEqual(q.map(r=>r.id), ['scope','cost','measure','amazon','move']);
-  assert.equal(questions([...Object.keys(platforms), ...Object.keys(needs)]).length,14);
+  assert.equal(questions([...Object.keys(platforms), ...Object.keys(needs)]).length,16);
 });
 test('an unknown requirement is not consent; a failed requirement takes priority', () => {
   const q = questions(['team']);
