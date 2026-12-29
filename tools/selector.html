@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self'; script-src 'self'; base-uri 'none'; form-action 'none'">
+<title>浏览器选型核对单 · EchoTrails</title>
+<link rel="stylesheet" href="guide.css">
+<script defer src="rules.js"></script><script defer src="selector.js"></script>
+</head>
+<body>
+<header><strong>EchoTrails <b>/</b> 选型工具</strong><span>仅在本机计算</span></header>
+<main>
+<h1>浏览器选型核对单</h1>
+<p class="intro">选择要管的平台和具体工作，再根据手里的证据，逐项核对两份方案。</p>
+<p id="loading">请解压完整文件夹并启用 JavaScript。</p>
+<div id="app" hidden>
+<aside>
+<fieldset><legend>经营平台</legend><div id="platforms"></div></fieldset>
+<fieldset><legend>团队需求</legend><div id="needs"></div></fieldset>
+<div class="actions"><button id="clear">清空</button><button id="save">导出核对单 .md</button></div>
+</aside>
+<div id="results" aria-live="polite"></div>
+<section><div class="head"><h2>核对项目</h2><span>方案 A</span><span>方案 B</span></div><div id="rows"></div></section>
+<p class="note">“不满足”优先于“未核对”。参考项不改变结论。取消勾选会清除该项作答，关闭前请导出。此处不内置任何厂商的评分。</p>
+</div></main></body></html>
